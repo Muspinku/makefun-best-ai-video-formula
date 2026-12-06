@@ -1,0 +1,9 @@
+LOCK-3 FORMULA: repeatable AI animation, same character, sound, look.
+1 SHEET (paste verbatim every scene): Milo, small orange tabby, big green eyes, blue knitted scarf. Seed 42; Milo-ref.png = start frame of every scene.
+2 TEMPLATE: '[Pixar 3D] [shot] Milo [action], [setting], soft warm light, slow push-in, seed 42, 9:16'.
+3 FLOW: sheet→3-beat board→stills→animate→voice→edit→QC vs sheet.
+4 TOOLS: Midjourney stills; Runway Gen-4 video; ElevenLabs voice 'Milo-warm'; CapCut edit; Suno piano.
+5 SETTINGS: 1080x1920, 24fps, motion 5/10, no fast pans, one style only.
+6 SOUND: one voice per character; rain loop -18dB, piano 60bpm, Milo's warm meow; no other voices.
+7 MILO: S1 wide, Milo walks in gentle rain, lantern unlit. S2 close-up, lantern glows gold, rain turns to sparkles. S3 wide, Milo shares light with friends under one umbrella.
+8 CARRY-OVER: reuse sheet+seed+ref+voice ID every scene; reject any frame where scarf, eyes or voice change; re-gen with the same seed.
