@@ -70,11 +70,12 @@ Salinan `entry.txt` yang dihasilkan tersimpan di `docs/entry.txt`.
 - `DRAFTS.md`: revisi v1 → v2 → v3 dengan alasan tiap revisi.
 - 3 screenshot terbaik tersimpan rapi di `docs/screenshots/`.
 - Repo: https://github.com/Muspinku/makefun-best-ai-video-formula
-  — commit final `604b61e` + commit audit (lihat bawah); remote HEAD ==
-  commit lokal (diverifikasi `git ls-remote`).
-- Kit check pada commit final: 4 passed, transcripts_present fail seperti
+  — code commit `604b61ec50b5ff83593402e91619cac171d7ac23`, audit commit
+  `c19b6b265baa0b982a763862e9a7373a3d5dc052` (remote HEAD == local HEAD,
+  diverifikasi `git ls-remote`); repo publik, dibuat 2026-12-06T18:11:06Z
+  (setelah pembukaan 16:26:15Z), 12 file, 306.385 byte.
+- Kit check pada commit audit: 4 passed, transcripts_present fail seperti
   yang diharapkan (bundle dibuat saat submit), 5 check at-submission
-  (repo_public, repo_owner, repo_created_after_open, commit_in_repo)
   terpenuhi setelah push — repo publik, owner Muspinku, dibuat setelah
   pembukaan, commit ada di remote.
 - Transkrip bundle: dibuat koordinator saat submit dari sesi ini.
